@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>Enroll in the Guild | ExploreX</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Work+Sans:ital,wght@0,100..900;1,100..900&amp;family=Space+Grotesk:wght@300..700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-dim": "#131313",
+              "outline-variant": "#54433a",
+              "on-primary-fixed-variant": "#574500",
+              "surface-container": "#20201f",
+              "surface-variant": "#353535",
+              "tertiary-fixed": "#ffdbcd",
+              "on-primary-fixed": "#241a00",
+              "on-tertiary-fixed": "#360f00",
+              "inverse-on-surface": "#313030",
+              "surface-bright": "#393939",
+              "surface-container-low": "#1c1b1b",
+              "surface-container-highest": "#353535",
+              "on-secondary-fixed-variant": "#3b4a3f",
+              "on-secondary-container": "#afc0b1",
+              "on-background": "#e5e2e1",
+              "tertiary-container": "#8d431f",
+              "inverse-surface": "#e5e2e1",
+              "outline": "#a28c81",
+              "surface-container-high": "#2a2a2a",
+              "on-secondary": "#253429",
+              "secondary": "#bacbbc",
+              "tertiary-fixed-dim": "#ffb596",
+              "secondary-fixed-dim": "#bacbbc",
+              "on-error-container": "#ffdad6",
+              "primary-container": "#6c5600",
+              "inverse-primary": "#735c00",
+              "surface": "#131313",
+              "secondary-fixed": "#d6e7d7",
+              "on-error": "#690005",
+              "background": "#131313",
+              "secondary-container": "#404f43",
+              "primary-fixed-dim": "#e9c349",
+              "on-tertiary": "#581e00",
+              "surface-tint": "#e9c349",
+              "on-surface-variant": "#dac2b6",
+              "tertiary": "#ffb596",
+              "error-container": "#93000a",
+              "primary-fixed": "#ffe088",
+              "on-tertiary-fixed-variant": "#76320f",
+              "on-secondary-fixed": "#101f15",
+              "on-primary-container": "#f2cb51",
+              "on-primary": "#3c2f00",
+              "on-tertiary-container": "#ffc1a7",
+              "error": "#ffb4ab",
+              "surface-container-lowest": "#0e0e0e",
+              "primary": "#e9c349",
+              "on-surface": "#e5e2e1"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Work Sans"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .noise-texture {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+        .parchment-glow {
+            background: radial-gradient(circle at center, rgba(233, 195, 73, 0.05) 0%, transparent 70%);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary min-h-screen flex flex-col items-center justify-center overflow-x-hidden p-6">
+<div class="fixed inset-0 noise-texture z-0"></div>
+<div class="fixed inset-0 parchment-glow z-0"></div>
+<!-- Main Container -->
+<main class="relative z-10 w-full max-w-lg mx-auto flex flex-col gap-12">
+<!-- Header & Identity -->
+<header class="flex flex-col gap-4 text-left">
+<div class="flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-4xl" data-icon="explore">explore</span>
+<span class="font-headline font-bold text-xl tracking-[0.2em] text-primary uppercase">ExploreX</span>
+</div>
+<div class="mt-4">
+<h1 class="font-headline text-5xl md:text-6xl font-extrabold text-on-surface tracking-tight leading-none mb-4">
+                    Joining the <br/><span class="text-primary italic">Cartographers Guild</span>
+</h1>
+<p class="font-body text-secondary text-lg max-w-md italic opacity-80 leading-relaxed">
+                    "Your journey remains unwritten until you sign the permanent ledger."
+                </p>
+</div>
+</header>
+<!-- Transactional Form: Enrollment Ledger -->
+<section class="bg-surface-container-low p-8 md:p-12 relative overflow-hidden shadow-2xl rounded-sm">
+<!-- Decorative Inner Border -->
+<div class="absolute inset-0 border border-outline-variant/15 pointer-events-none m-2"></div>
+<form class="flex flex-col gap-8 relative z-10">
+<!-- Name Field -->
+<div class="group">
+<label class="block font-label text-tertiary text-xs tracking-widest uppercase mb-2 ml-1">The Aspirant's Name</label>
+<div class="bg-surface-container-lowest border-b border-outline-variant/30 focus-within:border-primary transition-all duration-300">
+<input class="w-full bg-transparent border-none focus:ring-0 font-body text-on-surface placeholder:text-outline-variant/60 py-4 px-2" placeholder="Enter your full title..." type="text"/>
+</div>
+</div>
+<!-- Email Field -->
+<div class="group">
+<label class="block font-label text-tertiary text-xs tracking-widest uppercase mb-2 ml-1">Correspondence Address</label>
+<div class="bg-surface-container-lowest border-b border-outline-variant/30 focus-within:border-primary transition-all duration-300">
+<input class="w-full bg-transparent border-none focus:ring-0 font-body text-on-surface placeholder:text-outline-variant/60 py-4 px-2" placeholder="example@guild.frontier" type="email"/>
+</div>
+</div>
+<!-- Secure Cipher -->
+<div class="group">
+<label class="block font-label text-tertiary text-xs tracking-widest uppercase mb-2 ml-1">The Secure Cipher</label>
+<div class="bg-surface-container-lowest border-b border-outline-variant/30 focus-within:border-primary transition-all duration-300 relative">
+<input class="w-full bg-transparent border-none focus:ring-0 font-body text-on-surface placeholder:text-outline-variant/60 py-4 px-2" placeholder="••••••••••••" type="password"/>
+<span class="material-symbols-outlined absolute right-4 top-4 text-outline-variant/60 cursor-pointer hover:text-primary transition-colors" data-icon="key">key</span>
+</div>
+<p class="font-label text-[10px] text-outline mt-2 opacity-50 uppercase tracking-[0.1em]">Minimum of 12 cryptic characters required.</p>
+</div>
+<!-- Primary CTA -->
+<button class="group mt-4 relative w-full bg-primary text-on-primary font-headline font-extrabold text-xl py-5 rounded-sm tracking-widest uppercase transition-all duration-300 hover:brightness-110 active:scale-95 flex items-center justify-center gap-3 shadow-[0_8px_32px_rgba(233,195,73,0.15)] overflow-hidden" type="submit">
+<!-- Metal Sheen Effect -->
+<div class="absolute inset-0 bg-gradient-to-r from-transparent via-white/10 to-transparent -translate-x-full group-hover:translate-x-full transition-transform duration-1000"></div>
+<span class="material-symbols-outlined text-on-primary" data-icon="history_edu">history_edu</span>
+                    ENROLL IN GUILD
+                </button>
+</form>
+</section>
+<!-- Footer Actions -->
+<footer class="flex flex-col items-start gap-12 mt-4">
+<a class="group flex items-center gap-4 transition-all" href="#">
+<div class="h-[1px] w-8 bg-outline-variant group-hover:w-16 group-hover:bg-primary transition-all"></div>
+<span class="font-label text-xs tracking-[0.3em] text-on-surface/60 group-hover:text-primary uppercase">Already Enrolled? Sign In</span>
+</a>
+<!-- Decorative Asset Grid -->
+<div class="grid grid-cols-2 gap-4 w-full">
+<div class="aspect-video relative rounded-sm overflow-hidden grayscale contrast-125 opacity-40 hover:opacity-100 transition-opacity duration-500">
+<img alt="Antique Compass" class="object-cover w-full h-full" data-alt="Close-up of an aged brass compass on a dark leather surface with soft warm lantern light highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCgj0VSomWRTEGpv2hTGvpLEv5MxwygLeWDMKZjqdObTleQ_nla19p9g2CZvAzhk7Ny8pRMfmmvQL4yQ5vYeZd1kJzbAuTsL5Vj_hfZ0lc9133mX7HOTgp08F2sKZtafQ6Qviy-s_cNTqSYLRjdyTVh8Os3l1WjdiJ_Lv-5ElhvVz_9vjk7Br8y_cqD2MTtHVmECDTj9-91SzV1mtp5Ts5SAirb_YxUo4WDrgglb5LuCzJ3lM7sOSQwmMSuM_3BqdozH_9KJg-Yb5IY"/>
+</div>
+<div class="aspect-video relative rounded-sm overflow-hidden grayscale contrast-125 opacity-40 hover:opacity-100 transition-opacity duration-500">
+<img alt="Ancient Map" class="object-cover w-full h-full" data-alt="Detailed view of a hand-drawn vintage map with ink bleed textures and yellowed parchment paper" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBIUEE_VvyMxMLdLAMkInis-q0vnLudtIyI4Ijig0AqMS8K8hEYD7aB8lqBYCRehPore4s-EacwnCfaXNlVf_q7NoeOQZ9xS_DN6QXt-1L6WIlyUt4DPqmp-DEzliUxWobuzBQiRVGOMefOmLSNZD3zi-V5yBcYJyD8Y4Sbn6p8ejFP_nn0frCUTBQYSUTX8cChRD8Se0bQnRNI8S1eh5s_ylnwuVukYbiVIKbki0X4-vIHVROKYhj1lrVVMgYevTaaL5CBHyH6t6OE"/>
+</div>
+</div>
+</footer>
+</main>
+<!-- Background Decoration: Coordinates -->
+<div class="fixed bottom-12 right-12 hidden lg:flex flex-col items-end opacity-20 pointer-events-none">
+<span class="font-label text-xs tracking-[0.5em] text-outline mb-1">LAT: 52.5200° N</span>
+<span class="font-label text-xs tracking-[0.5em] text-outline">LON: 13.4050° E</span>
+</div>
+<!-- Interactive Map Pin Overlay (Floating Tool) -->
+<div class="fixed top-12 right-12 bg-surface-bright/40 backdrop-blur-xl p-4 rounded-full border border-outline-variant/20 hidden md:flex items-center gap-3 shadow-2xl">
+<div class="w-10 h-10 rounded-full bg-primary flex items-center justify-center">
+<span class="material-symbols-outlined text-on-primary text-xl" data-icon="location_searching">location_searching</span>
+</div>
+<div class="pr-4">
+<div class="font-label text-[10px] uppercase tracking-widest text-primary">Station</div>
+<div class="font-body text-xs font-bold text-on-surface">The High Frontier</div>
+</div>
+</div>
+</body></html>

@@ -1,0 +1,320 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Work+Sans:wght@300;400;500;600&amp;family=Space+Grotesk:wght@300;400;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#0e0e0e",
+              "on-primary": "#3c2f00",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-high": "#2a2a2a",
+              "surface-container": "#20201f",
+              "surface-container-highest": "#353535",
+              "on-error": "#690005",
+              "surface-bright": "#393939",
+              "secondary-fixed-dim": "#bacbbc",
+              "on-tertiary": "#581e00",
+              "on-tertiary-container": "#ffc1a7",
+              "on-tertiary-fixed": "#360f00",
+              "tertiary-fixed-dim": "#ffb596",
+              "surface-dim": "#131313",
+              "on-primary-fixed": "#241a00",
+              "on-secondary-fixed-variant": "#3b4a3f",
+              "primary-fixed": "#ffe088",
+              "secondary-fixed": "#d6e7d7",
+              "surface-variant": "#353535",
+              "on-primary-fixed-variant": "#574500",
+              "primary-fixed-dim": "#e9c349",
+              "surface-container-low": "#1c1b1b",
+              "primary": "#e9c349",
+              "on-secondary-container": "#afc0b1",
+              "tertiary-fixed": "#ffdbcd",
+              "on-background": "#e5e2e1",
+              "on-error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#76320f",
+              "background": "#131313",
+              "surface": "#131313",
+              "on-secondary-fixed": "#101f15",
+              "inverse-primary": "#735c00",
+              "on-primary-container": "#f2cb51",
+              "secondary-container": "#404f43",
+              "secondary": "#bacbbc",
+              "inverse-on-surface": "#313030",
+              "outline-variant": "#54433a",
+              "error-container": "#93000a",
+              "on-surface": "#e5e2e1",
+              "tertiary-container": "#8d431f",
+              "on-secondary": "#253429",
+              "primary-container": "#6c5600",
+              "on-surface-variant": "#dac2b6",
+              "tertiary": "#ffb596",
+              "outline": "#a28c81",
+              "surface-tint": "#e9c349",
+              "error": "#ffb4ab"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Work Sans", "sans-serif"],
+              "label": ["Space Grotesk", "monospace"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            vertical-align: middle;
+        }
+        .texture-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.03;
+            pointer-events: none;
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body min-h-screen selection:bg-primary selection:text-on-primary">
+<div class="texture-overlay fixed inset-0 z-[100]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-stone-900 dark:bg-[#131313] border-b-2 border-[#353535] shadow-[0_4px_0_0_rgba(0,0,0,0.3)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#e9c349] text-2xl" data-icon="explore">explore</span>
+<h1 class="text-2xl font-black uppercase tracking-widest text-[#e9c349] drop-shadow-sm font-serif">EXPLOREX</h1>
+</div>
+<div class="flex items-center gap-6">
+<nav class="hidden md:flex gap-8 font-label text-sm tracking-widest uppercase">
+<a class="text-[#e9c349] hover:text-[#e9c349] transition-colors" href="#">Plan</a>
+<a class="text-[#bacbbc] hover:text-[#e9c349] transition-colors" href="#">Logbook</a>
+<a class="text-[#bacbbc] hover:text-[#e9c349] transition-colors" href="#">Atlas</a>
+</nav>
+<button class="material-symbols-outlined text-[#bacbbc] hover:text-[#e9c349] transition-colors" data-icon="settings">settings</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-7xl mx-auto">
+<!-- Header Section -->
+<section class="mb-16">
+<div class="flex flex-col gap-2 mb-4">
+<span class="font-label text-tertiary text-xs uppercase tracking-[0.2em]">Mission Protocol 082</span>
+<h2 class="font-headline text-5xl md:text-6xl font-medium tracking-tight max-w-2xl leading-tight">Drafting Your Next <span class="italic text-primary">Expedition.</span></h2>
+</div>
+<p class="font-body text-secondary max-w-xl text-lg opacity-80 leading-relaxed">Adjust the parameters below to calibrate your journey. Every selection alters the path forward.</p>
+</section>
+<div class="grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Selection Canvas (Left) -->
+<div class="lg:col-span-7 space-y-12">
+<!-- Destination Selection -->
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="font-label text-tertiary">01</span>
+<h3 class="font-headline text-2xl">Target Region</h3>
+</div>
+<div class="grid grid-cols-2 md:grid-cols-3 gap-4">
+<!-- Card 1 -->
+<div class="group relative aspect-square bg-surface-container overflow-hidden cursor-pointer ring-1 ring-outline-variant/20 hover:ring-primary/40 transition-all duration-300">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-110 transition-transform duration-700" data-alt="jagged mountain peaks covered in snow under a dramatic overcast sky with cold blue tones" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAYvnBdMGtgArUDeZjxd7eWdcKAN8bzI6VS6VBli9i5rn5-X-NdHwVGMtbdDtMHs_PMpaF4wOawf6DCgnJ-8Ohz7pJ0MsZ3IByw7HzZb-GLjaaQsuHIwMGQpwZoz5aFZh4Kij-7GPbWFFQ0_JMEdu6zJ0j61i6S9qtrH6Y7Co7xm35LnXMrD_uVFMaGFVthIlNG_Sqe_C0aK2s3KkXHUHU3G6a1pvY3kSu4Ewq7DsRM3Th9u3DDiz_8ObkTzg5uvwG6eqgtLn_02mh7"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="font-label text-[10px] uppercase tracking-widest text-secondary block mb-1">Terrain</span>
+<span class="font-headline text-xl text-on-surface">Alps</span>
+</div>
+</div>
+<!-- Card 2 -->
+<div class="group relative aspect-square bg-surface-container overflow-hidden cursor-pointer ring-1 ring-primary/60 shadow-[0_0_20px_rgba(233,195,73,0.1)]">
+<img class="absolute inset-0 w-full h-full object-cover opacity-80" data-alt="dense tropical rainforest with sunlight filtering through large palm leaves and ferns in deep green hues" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAqs79H82o7ZMO2OlZLpyiI_tgh88PTMZFlLTLLc6XKyrnvxHnzsQHi4o7Mrf1lSMcub7NzQ8T3Lc3SYRhfllnX-00sj0C2ZUY15_mf_J3BJled35u0TS9t7R3B8duR7H-ldWc1QKnGD_wWysHJjdJSjkgBHJBHLTORVe5xS-MvuSrbU0eu5xlxXktXj0U2iQNGae3KWgwdWjV4eA-Km8pczXiSeaYuyuX3Ue_ePhgpguVnACjoE1lGjoCSAhFfYAjSLvwjh-sGR5SC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute top-2 right-2">
+<span class="material-symbols-outlined text-primary text-sm" style="font-variation-settings: 'FILL' 1;">check_circle</span>
+</div>
+<div class="absolute bottom-4 left-4">
+<span class="font-label text-[10px] uppercase tracking-widest text-primary block mb-1">Active</span>
+<span class="font-headline text-xl text-on-surface">Amazonia</span>
+</div>
+</div>
+<!-- Card 3 -->
+<div class="group relative aspect-square bg-surface-container overflow-hidden cursor-pointer ring-1 ring-outline-variant/20 hover:ring-primary/40 transition-all duration-300">
+<img class="absolute inset-0 w-full h-full object-cover opacity-60 group-hover:scale-110 transition-transform duration-700" data-alt="crystal clear turquoise water hitting a white sand beach with a lone volcanic rock formation" src="https://lh3.googleusercontent.com/aida-public/AB6AXuCeESUT1fopAJuOTIfsFh0K7ZeABLtVvm8nzjaNkre_7xEh-sYW__vXjXgjNhSxjXTTzD_hiAnDp9pq-303i2XJioGdint9hGplHnYCBN9Gg_Yu38_LvLi2fu1YTZ_wZPEQVJsUSFsbgL02WmRr_zY7QuOgDrmu2V3JeEOeb1EQ0H1rAfrnHLE3Zcd8GT1UOd86VjHEo5APv7jXxPzhvGkGEYbB9ziMugz1b7QE10ZUZUQa4cWY7tm2xGkqC63ymn3GZ_nM4niIpPUC"/>
+<div class="absolute inset-0 bg-gradient-to-t from-surface-container via-transparent to-transparent"></div>
+<div class="absolute bottom-4 left-4">
+<span class="font-label text-[10px] uppercase tracking-widest text-secondary block mb-1">Terrain</span>
+<span class="font-headline text-xl text-on-surface">Archipelago</span>
+</div>
+</div>
+</div>
+</div>
+<!-- Duration & Budget Sliders -->
+<div class="grid grid-cols-1 md:grid-cols-2 gap-12">
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="font-label text-tertiary">02</span>
+<h3 class="font-headline text-2xl">Duration</h3>
+</div>
+<span class="font-label text-primary">14 Days</span>
+</div>
+<div class="relative h-8 flex items-center">
+<div class="absolute w-full h-1 bg-surface-container-highest rounded-full"></div>
+<div class="absolute w-[60%] h-1 bg-primary rounded-full"></div>
+<div class="absolute left-[60%] w-6 h-6 bg-primary rounded-sm shadow-[0_0_15px_rgba(233,195,73,0.4)] ring-4 ring-background -translate-x-1/2 flex items-center justify-center cursor-grab active:cursor-grabbing">
+<div class="w-1 h-3 bg-on-primary/30 rounded-full"></div>
+</div>
+</div>
+<div class="flex justify-between font-label text-[10px] text-secondary/40 uppercase tracking-widest">
+<span>Sojourn</span>
+<span>Odyssey</span>
+</div>
+</div>
+<div class="space-y-6">
+<div class="flex items-center justify-between">
+<div class="flex items-center gap-4">
+<span class="font-label text-tertiary">03</span>
+<h3 class="font-headline text-2xl">Endowment</h3>
+</div>
+<span class="font-label text-primary">$$$—</span>
+</div>
+<div class="relative h-8 flex items-center">
+<div class="absolute w-full h-1 bg-surface-container-highest rounded-full"></div>
+<div class="absolute w-[40%] h-1 bg-primary rounded-full"></div>
+<div class="absolute left-[40%] w-6 h-6 bg-primary rounded-sm shadow-[0_0_15px_rgba(233,195,73,0.4)] ring-4 ring-background -translate-x-1/2 flex items-center justify-center cursor-grab active:cursor-grabbing">
+<div class="w-1 h-3 bg-on-primary/30 rounded-full"></div>
+</div>
+</div>
+<div class="flex justify-between font-label text-[10px] text-secondary/40 uppercase tracking-widest">
+<span>Ascetic</span>
+<span>Noble</span>
+</div>
+</div>
+</div>
+<!-- Preferences Toggles -->
+<div class="space-y-6">
+<div class="flex items-center gap-4">
+<span class="font-label text-tertiary">04</span>
+<h3 class="font-headline text-2xl">Operational Mode</h3>
+</div>
+<div class="flex flex-wrap gap-4">
+<button class="px-6 py-3 bg-primary text-on-primary font-label text-sm uppercase tracking-widest flex items-center gap-3 shadow-lg">
+<span class="material-symbols-outlined text-lg" style="font-variation-settings: 'FILL' 1;">visibility</span>
+                            Discovery
+                        </button>
+<button class="px-6 py-3 bg-surface-container-highest text-on-surface font-label text-sm uppercase tracking-widest flex items-center gap-3 hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-lg">history_edu</span>
+                            Documentation
+                        </button>
+<button class="px-6 py-3 bg-surface-container-highest text-on-surface font-label text-sm uppercase tracking-widest flex items-center gap-3 hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-lg">speed</span>
+                            Exertion
+                        </button>
+<button class="px-6 py-3 bg-surface-container-highest text-on-surface font-label text-sm uppercase tracking-widest flex items-center gap-3 hover:bg-surface-bright transition-colors">
+<span class="material-symbols-outlined text-lg">shield</span>
+                            Survivalist
+                        </button>
+</div>
+</div>
+</div>
+<!-- Analysis & Itinerary Overview (Right) -->
+<div class="lg:col-span-5">
+<div class="sticky top-24 space-y-8">
+<!-- Cinematic Loading Placeholder -->
+<div class="bg-surface-container-low p-8 ring-1 ring-outline-variant/10 relative overflow-hidden">
+<div class="absolute top-0 left-0 w-full h-1 bg-gradient-to-r from-transparent via-primary/50 to-transparent"></div>
+<div class="flex flex-col items-center text-center py-12 space-y-6">
+<div class="relative w-32 h-32 flex items-center justify-center">
+<div class="absolute inset-0 border border-primary/20 rounded-full animate-ping opacity-20"></div>
+<div class="absolute inset-2 border border-secondary/20 rounded-full"></div>
+<span class="material-symbols-outlined text-4xl text-primary animate-pulse" data-icon="explore">explore</span>
+</div>
+<div>
+<h4 class="font-headline text-xl mb-2 italic">Planning your expedition...</h4>
+<p class="font-label text-[10px] text-secondary/60 uppercase tracking-[0.3em]">Analyzing topographics &amp; weather patterns</p>
+</div>
+<!-- Analysis Lines UI -->
+<div class="w-full space-y-2 max-w-[200px]">
+<div class="h-0.5 bg-surface-container-highest w-full relative overflow-hidden">
+<div class="absolute inset-y-0 left-0 bg-primary/40 w-1/3 animate-[shimmer_2s_infinite]"></div>
+</div>
+<div class="h-0.5 bg-surface-container-highest w-[80%] mx-auto relative overflow-hidden">
+<div class="absolute inset-y-0 left-0 bg-secondary/40 w-1/2 animate-[shimmer_3s_infinite]"></div>
+</div>
+<div class="h-0.5 bg-surface-container-highest w-[60%] mx-auto relative overflow-hidden">
+<div class="absolute inset-y-0 left-0 bg-tertiary/40 w-1/4 animate-[shimmer_1.5s_infinite]"></div>
+</div>
+</div>
+</div>
+</div>
+<!-- Itinerary Overview (Preview) -->
+<div class="space-y-4">
+<div class="flex items-center justify-between font-label text-[10px] uppercase tracking-widest text-secondary mb-2">
+<span>Manifest Summary</span>
+<span>Ref: EX-992-B</span>
+</div>
+<div class="space-y-px">
+<!-- Day 1 Card -->
+<div class="p-6 bg-surface-container hover:bg-surface-bright transition-colors cursor-default group border-l-2 border-primary">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label text-xs text-primary">Day 01 — Arrival</span>
+<span class="material-symbols-outlined text-sm text-secondary opacity-0 group-hover:opacity-100 transition-opacity">north_east</span>
+</div>
+<h5 class="font-headline text-lg">Basecamp Manaus Insertion</h5>
+<p class="font-body text-sm text-secondary/70 mt-1">Initial gear calibration and local guide synchronization.</p>
+</div>
+<!-- Day 2 Card -->
+<div class="p-6 bg-surface-container hover:bg-surface-bright transition-colors cursor-default group border-l-2 border-transparent">
+<div class="flex justify-between items-start mb-2">
+<span class="font-label text-xs text-secondary/60">Day 02 — Traverse</span>
+<span class="material-symbols-outlined text-sm text-secondary opacity-0 group-hover:opacity-100 transition-opacity">north_east</span>
+</div>
+<h5 class="font-headline text-lg">The Black Water Tributaries</h5>
+<p class="font-body text-sm text-secondary/70 mt-1">Navigating the Rio Negro into uncharted biodiversity zones.</p>
+</div>
+<!-- Finalize Button -->
+<button class="w-full mt-6 py-5 bg-primary text-on-primary font-label font-bold text-sm uppercase tracking-widest flex items-center justify-center gap-4 hover:shadow-[0_0_30px_rgba(233,195,73,0.2)] active:scale-[0.98] transition-all">
+<span>Commit Expedition</span>
+<span class="material-symbols-outlined">auto_fix_high</span>
+</button>
+</div>
+</div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1c1b1b] dark:bg-[#1c1b1b] rounded-t-sm border-t border-[#353535] shadow-[0_-4px_12px_rgba(0,0,0,0.5)] md:hidden">
+<button class="flex flex-col items-center justify-center bg-[#353535] text-[#e9c349] rounded-sm p-3 ring-1 ring-[#e9c349]/20">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+<span class="font-mono uppercase text-[10px] tracking-tighter mt-1">Plan</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#bacbbc] p-3 opacity-60">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+<span class="font-mono uppercase text-[10px] tracking-tighter mt-1">Log</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#bacbbc] p-3 opacity-60">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+<span class="font-mono uppercase text-[10px] tracking-tighter mt-1">Atlas</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#bacbbc] p-3 opacity-60">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+<span class="font-mono uppercase text-[10px] tracking-tighter mt-1">Intel</span>
+</button>
+</nav>
+<style>
+        @keyframes shimmer {
+            0% { transform: translateX(-100%); }
+            100% { transform: translateX(400%); }
+        }
+    </style>
+</body></html>

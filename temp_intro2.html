@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Space+Grotesk:wght@300..700&amp;family=Inter:wght@400;700&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-secondary-fixed-variant": "#004f58",
+              "on-tertiary-container": "#ffc652",
+              "on-error": "#690005",
+              "primary-fixed": "#ffdad3",
+              "tertiary": "#f7bd48",
+              "on-secondary": "#00363d",
+              "on-tertiary": "#412d00",
+              "surface-container-high": "#2d2926",
+              "inverse-primary": "#9f402d",
+              "on-primary": "#611205",
+              "on-background": "#e9e1dc",
+              "tertiary-fixed": "#ffdea6",
+              "secondary-container": "#00e3fd",
+              "on-tertiary-fixed-variant": "#5d4200",
+              "on-surface": "#e9e1dc",
+              "surface-container-highest": "#383431",
+              "primary": "#ffb4a5",
+              "inverse-surface": "#e9e1dc",
+              "primary-fixed-dim": "#ffb4a5",
+              "surface": "#161310",
+              "on-surface-variant": "#dac2b6",
+              "surface-container-lowest": "#100e0b",
+              "on-primary-container": "#ffc0b3",
+              "surface-bright": "#3c3835",
+              "error-container": "#93000a",
+              "surface-dim": "#161310",
+              "on-tertiary-fixed": "#271900",
+              "primary-container": "#973a27",
+              "surface-container-low": "#1e1b18",
+              "inverse-on-surface": "#33302c",
+              "error": "#ffb4ab",
+              "on-secondary-fixed": "#001f24",
+              "secondary-fixed-dim": "#00daf3",
+              "tertiary-fixed-dim": "#f7bd48",
+              "on-primary-fixed": "#3e0500",
+              "secondary-fixed": "#9cf0ff",
+              "background": "#161310",
+              "surface-variant": "#383431",
+              "on-secondary-container": "#00616d",
+              "surface-container": "#221f1c",
+              "on-primary-fixed-variant": "#802918",
+              "surface-tint": "#ffb4a5",
+              "outline-variant": "#54433a",
+              "outline": "#a28c81",
+              "tertiary-container": "#735200",
+              "on-error-container": "#ffdad6",
+              "secondary": "#bdf4ff"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Space Grotesk"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0px", "lg": "0px", "xl": "0px", "full": "9999px"},
+          },
+        },
+      }
+    </script>
+<style>.material-symbols-outlined {
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24
+    }
+.grainy-texture {
+    background-image: url(https://lh3.googleusercontent.com/aida-public/AB6AXuCUh6314c4CUwDzSVN3h5_ABgA0-1j-O6Y6BwNBLuC7N2ZdgeLeYEZK5olzQQIvyVGMHeYDjhaplP_oMW3MZ_jbrHo4ZyijJ3AdsTt73tT1bKMRyq_lqvCazFF8xG9_t1-lnHqk675e6QYzXYARF5p7b_-MbtzV3ytE-Pzv01vUctteAfIznXq7HZJ9zh6MZkh6O61VEX67vKHdEPy8NaG6z35xBWGVpF0tx1AHUr9_UF4zyfhkti0OvfWtRL2U5sQIlrAySzY4-kY);
+    opacity: 0.05;
+    pointer-events: none
+    }
+.vignette {
+    background: radial-gradient(circle, transparent 20%, #161310 100%)
+    }
+.globe-glow {
+    box-shadow: 0 0 100px 20px rgba(189, 244, 255, 0.05)
+    }</style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body overflow-hidden select-none">
+<!-- Cinematic Background Container -->
+<div class="fixed inset-0 z-0 overflow-hidden flex items-center justify-center">
+<!-- High-fidelity globe visual representation -->
+<div class="relative w-[140vw] h-[140vw] md:w-[80vw] md:h-[80vw] rounded-full overflow-hidden opacity-40 globe-glow">
+<img class="w-full h-full object-cover scale-110" data-alt="cinematic close-up of a dark spinning earth with glowing blue city lights and golden topographical map lines, dark cinematic atmosphere" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDb_gvXsr0N_8Qwyy_rj7n9D3RJ38IwQxmiD8gXUHH7KZj_XCriM7W5eGvoHY3mcwdR--d8sPWfaHnw93-OnDgxWA_zOCg05EX91fXl3oPysdAVFa3KJ3UK2UCHaI2uiRUv6jAC7SGOFGwhgXWsvCPkIGmYuyn_hQMRGZ2oybNFPqh-oOvCjb9UmbpzreNm_zizSKy3gpsDfVlBgad0gkktYYPEuEGPEo3qR1KWnrsIOdCp9ld2hW7ugMb0IIUzjL8VPXbbdBVoUaM"/>
+<!-- Atmospheric Layers -->
+<div class="absolute inset-0 bg-gradient-to-t from-surface via-transparent to-surface opacity-60"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-full h-full bg-[radial-gradient(circle,transparent_40%,#161310_70%)]"></div>
+</div>
+</div>
+<!-- Vignette & Grain -->
+<div class="absolute inset-0 vignette pointer-events-none"></div>
+<div class="absolute inset-0 grainy-texture pointer-events-none"></div>
+</div>
+<!-- Top Navigation (Shell Implementation) -->
+<nav class="fixed top-0 w-full z-50 flex justify-between items-center px-6 py-4">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-primary text-2xl" data-icon="menu">menu</span>
+<span class="font-headline italic tracking-wide text-lg text-primary">CURRENT_MISSION</span>
+</div>
+<div class="flex items-center gap-2">
+<span class="font-headline uppercase tracking-widest text-on-background/80 text-sm">RANK_V</span>
+<span class="material-symbols-outlined text-secondary text-xs" data-icon="token" style="font-variation-settings: 'FILL' 1;">token</span>
+</div>
+<!-- Shadow/Gradient Separation from JSON -->
+<div class="absolute bottom-0 left-0 w-full h-2 bg-gradient-to-b from-[#383431] to-transparent translate-y-full opacity-30"></div>
+</nav>
+<!-- Main Content Canvas -->
+<main class="relative z-10 min-h-screen flex flex-col items-center justify-center px-6">
+<!-- Coordinate HUD Overlay -->
+<div class="absolute top-32 left-8 md:left-24 hidden md:block">
+<div class="flex flex-col gap-1 border-l border-outline-variant/30 pl-4 py-2">
+<span class="text-secondary text-[10px] font-body tracking-[0.3em] uppercase">LATITUDE: 45.4215° N</span>
+<span class="text-secondary text-[10px] font-body tracking-[0.3em] uppercase">LONGITUDE: 75.6972° W</span>
+<div class="w-12 h-[1px] bg-secondary/40 mt-2"></div>
+</div>
+</div>
+<!-- Central Title Artifact -->
+<div class="text-center space-y-2">
+<p class="text-tertiary font-body text-[10px] tracking-[0.5em] uppercase opacity-60 mb-4">THE FRONTIER AWAITS</p>
+<h1 class="font-headline text-7xl md:text-9xl text-on-surface font-extrabold tracking-tighter italic">
+                EXPLOREX
+            </h1>
+<div class="flex justify-center items-center gap-4 mt-2">
+<div class="h-[1px] w-8 md:w-24 bg-outline-variant"></div>
+<span class="font-body text-xs md:text-sm text-outline tracking-[0.2em]">EST. 2024 — UNCHARTED SECTOR</span>
+<div class="h-[1px] w-8 md:w-24 bg-outline-variant"></div>
+</div>
+</div>
+<!-- Metadata Grid (Bento Lite) -->
+<div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-8 max-w-4xl w-full opacity-80">
+<div class="bg-surface-container/40 backdrop-blur-md p-6 border-l border-primary/20">
+<p class="text-primary font-headline italic text-xl mb-1">01. Discovery</p>
+<p class="text-on-surface-variant text-xs font-body leading-relaxed">Chart the unknown territories of the digital frontier through immersive spatial navigation.</p>
+</div>
+<div class="bg-surface-container/40 backdrop-blur-md p-6 border-l border-secondary/20">
+<p class="text-secondary font-headline italic text-xl mb-1">02. Persistence</p>
+<p class="text-on-surface-variant text-xs font-body leading-relaxed">Maintain biological sync while traversing high-altitude data streams and necrotic zones.</p>
+</div>
+<div class="bg-surface-container/40 backdrop-blur-md p-6 border-l border-tertiary/20">
+<p class="text-tertiary font-headline italic text-xl mb-1">03. Legacy</p>
+<p class="text-on-surface-variant text-xs font-body leading-relaxed">Leave your mark on the ledger. Every expedition contributes to the collective map.</p>
+</div>
+</div>
+</main>
+<!-- Bottom Action Area -->
+<div class="fixed bottom-0 left-0 w-full z-50 flex flex-col items-center pb-12 pointer-events-none">
+<!-- Large Tactile CTA (The Artifact Button) -->
+<button class="pointer-events-auto group relative overflow-hidden bg-gradient-to-br from-primary-container to-primary px-10 py-5 shadow-[0_10px_40px_rgba(151,58,39,0.4)] active:scale-95 transition-all duration-300">
+<!-- Embossed Leather Texture Overlay -->
+<div class="absolute inset-0 bg-[url('https://www.transparenttextures.com/patterns/leather.png')] opacity-30 mix-blend-overlay"></div>
+<div class="flex items-center gap-3 relative z-10">
+<span class="material-symbols-outlined text-on-primary-fixed text-2xl" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="font-body font-bold text-on-primary-fixed tracking-widest text-lg">BEGIN EXPEDITION</span>
+</div>
+<!-- Technical Detail (Corner Accents) -->
+<div class="absolute top-0 right-0 w-2 h-2 border-t border-r border-on-primary-fixed/30"></div>
+<div class="absolute bottom-0 left-0 w-2 h-2 border-b border-l border-on-primary-fixed/30"></div>
+</button>
+<!-- Subtle Navigation Anchor Hint -->
+<div class="mt-8 flex gap-12 pointer-events-auto">
+<div class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-lg transition-colors group-hover:text-primary" data-icon="fort">fort</span>
+<span class="text-[8px] font-label uppercase tracking-widest text-outline">Outpost</span>
+</div>
+<div class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-primary text-lg" data-icon="explore" style="font-variation-settings: 'FILL' 1;">explore</span>
+<span class="text-[8px] font-label uppercase tracking-widest text-primary">Explore</span>
+</div>
+<div class="flex flex-col items-center gap-1 group">
+<span class="material-symbols-outlined text-on-tertiary-fixed text-lg transition-colors group-hover:text-primary" data-icon="menu_book">menu_book</span>
+<span class="text-[8px] font-label uppercase tracking-widest text-outline">Log</span>
+</div>
+</div>
+</div>
+<!-- Decorative HUD Elements -->
+<div class="fixed bottom-8 left-8 hidden lg:block opacity-30 pointer-events-none">
+<div class="w-16 h-16 rounded-full border border-secondary/20 flex items-center justify-center p-2">
+<div class="w-full h-[1px] bg-secondary/40 rotate-45"></div>
+<div class="absolute inset-0 flex items-center justify-center">
+<div class="w-8 h-8 rounded-full border-t border-secondary"></div>
+</div>
+</div>
+</div>
+<div class="fixed top-24 right-8 hidden lg:block opacity-20 pointer-events-none">
+<div class="space-y-4">
+<div class="h-32 w-[1px] bg-gradient-to-b from-transparent via-outline to-transparent"></div>
+<div class="text-[10px] font-label text-outline rotate-90 origin-left translate-x-1 whitespace-nowrap">SECTOR_7_STABLE</div>
+</div>
+</div>
+</body></html>

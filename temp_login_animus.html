@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>The Cartographer's Ledger - Synchronize</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,wght@0,400;0,700;1,400;1,700&amp;family=Work+Sans:wght@300;400;600&amp;family=Space+Grotesk:wght@300;500;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "on-primary": "#3c2f00",
+              "primary-container": "#6c5600",
+              "on-secondary-container": "#afc0b1",
+              "on-secondary-fixed-variant": "#3b4a3f",
+              "tertiary-fixed": "#ffdbcd",
+              "surface-container-highest": "#353535",
+              "background": "#131313",
+              "primary": "#e9c349",
+              "on-secondary": "#253429",
+              "tertiary-container": "#8d431f",
+              "primary-fixed-dim": "#e9c349",
+              "surface-tint": "#e9c349",
+              "on-tertiary-container": "#ffc1a7",
+              "primary-fixed": "#ffe088",
+              "outline": "#a28c81",
+              "tertiary": "#ffb596",
+              "secondary-fixed": "#d6e7d7",
+              "error-container": "#93000a",
+              "error": "#ffb4ab",
+              "on-background": "#e5e2e1",
+              "on-tertiary-fixed": "#360f00",
+              "secondary": "#bacbbc",
+              "inverse-surface": "#e5e2e1",
+              "inverse-primary": "#735c00",
+              "inverse-on-surface": "#313030",
+              "secondary-fixed-dim": "#bacbbc",
+              "surface-dim": "#131313",
+              "surface": "#131313",
+              "outline-variant": "#54433a",
+              "on-tertiary": "#581e00",
+              "surface-container-high": "#2a2a2a",
+              "tertiary-fixed-dim": "#ffb596",
+              "surface-bright": "#393939",
+              "on-error": "#690005",
+              "surface-container-lowest": "#0e0e0e",
+              "on-primary-fixed-variant": "#574500",
+              "surface-container-low": "#1c1b1b",
+              "on-error-container": "#ffdad6",
+              "surface-container": "#20201f",
+              "on-tertiary-fixed-variant": "#76320f",
+              "on-primary-fixed": "#241a00",
+              "on-secondary-fixed": "#101f15",
+              "on-surface-variant": "#dac2b6",
+              "surface-variant": "#353535",
+              "secondary-container": "#404f43",
+              "on-primary-container": "#f2cb51",
+              "on-surface": "#e5e2e1"
+            },
+            fontFamily: {
+              "headline": ["Newsreader", "serif"],
+              "body": ["Work Sans", "sans-serif"],
+              "label": ["Space Grotesk", "monospace"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+        .grain-overlay {
+            background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+            opacity: 0.04;
+        }
+        .grid-overlay {
+            background-image: linear-gradient(to right, rgba(233, 195, 73, 0.05) 1px, transparent 1px),
+                              linear-gradient(to bottom, rgba(233, 195, 73, 0.05) 1px, transparent 1px);
+            background-size: 40px 40px;
+        }
+        .animus-glow {
+            box-shadow: 0 0 15px rgba(233, 195, 73, 0.2);
+        }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-surface text-on-surface font-body selection:bg-primary selection:text-on-primary">
+<!-- Background Layer -->
+<div class="fixed inset-0 z-0">
+<img class="w-full h-full object-cover opacity-40 mix-blend-luminosity" data-alt="atmospheric dark top-down shot of a vintage brass compass on a weathered parchment world map with soft candlelight highlights" src="https://lh3.googleusercontent.com/aida-public/AB6AXuAu_HPeiQlDtvt4AtajpNIEbQrYKOPybv6o3_yrN6bjVjUAyaKfsRQh2u7PGxKOo2Eif6NyErmG6kwdPcDIkoqeTLGO5Tx_giAb1KbxLMq6OgnSDjSy8_cY80MddRUKD2wFqfORIlJH8G7YmJthjH13GIcBGPSXd9ygA1J13a72xnFQ39bpXKI0mdKX7q5ik4tLb6XjNO5VkMegInh9y5_ErFwug8NKe0xgdG6rmYUudLhI2GdVHYjybQX-lVmloHYEs4gm6c0I4RT4"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-background/80"></div>
+<div class="absolute inset-0 grain-overlay"></div>
+<div class="absolute inset-0 grid-overlay"></div>
+</div>
+<!-- Main Content Canvas -->
+<main class="relative z-10 min-h-screen flex flex-col items-center justify-center p-6 sm:p-12">
+<!-- Branding Header -->
+<header class="mb-12 text-center">
+<div class="flex items-center justify-center gap-3 mb-2 opacity-80">
+<span class="w-8 h-[1px] bg-primary/40"></span>
+<span class="font-label text-[10px] uppercase tracking-[0.3em] text-secondary">Fragment Detected</span>
+<span class="w-8 h-[1px] bg-primary/40"></span>
+</div>
+<h1 class="font-headline italic text-4xl md:text-6xl text-primary tracking-tight">
+                SYNCHRONIZE CREDENTIALS
+            </h1>
+</header>
+<!-- Animus Login Panel -->
+<div class="w-full max-w-md relative group">
+<!-- Decorative Corner Brackets -->
+<div class="absolute -top-2 -left-2 w-8 h-8 border-t-2 border-l-2 border-on-surface/20"></div>
+<div class="absolute -top-2 -right-2 w-8 h-8 border-t-2 border-r-2 border-on-surface/20"></div>
+<div class="absolute -bottom-2 -left-2 w-8 h-8 border-b-2 border-l-2 border-on-surface/20"></div>
+<div class="absolute -bottom-2 -right-2 w-8 h-8 border-b-2 border-r-2 border-on-surface/20"></div>
+<section class="bg-surface-container-low/80 backdrop-blur-xl p-8 md:p-10 animus-glow ring-1 ring-white/5 relative overflow-hidden">
+<!-- Subtle Texture Layer -->
+<div class="absolute inset-0 grain-overlay pointer-events-none"></div>
+<form class="space-y-8 relative">
+<!-- Explorer ID Field -->
+<div class="space-y-2 group/input">
+<div class="flex justify-between items-end">
+<label class="font-label text-[10px] uppercase tracking-widest text-tertiary" for="explorer-id">
+                                Explorer ID
+                            </label>
+<span class="font-label text-[8px] text-on-surface-variant/40">U_ID: 882.01</span>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-0 ring-1 ring-white/10 focus:ring-primary/50 text-on-surface font-body px-4 py-3 placeholder:text-on-surface-variant/20 transition-all" id="explorer-id" name="explorer-id" placeholder="Enter Identity String..." type="text"/>
+<div class="absolute bottom-0 left-0 w-0 h-[1px] bg-primary transition-all duration-500 group-focus-within/input:w-full"></div>
+</div>
+</div>
+<!-- Secure Cipher Field -->
+<div class="space-y-2 group/input">
+<div class="flex justify-between items-end">
+<label class="font-label text-[10px] uppercase tracking-widest text-tertiary" for="cipher">
+                                Secure Cipher
+                            </label>
+<span class="font-label text-[8px] text-on-surface-variant/40">ENCRYPT: AES-256</span>
+</div>
+<div class="relative">
+<input class="w-full bg-surface-container-lowest border-0 ring-1 ring-white/10 focus:ring-primary/50 text-on-surface font-body px-4 py-3 placeholder:text-on-surface-variant/20 transition-all" id="cipher" name="cipher" placeholder="••••••••••••" type="password"/>
+<div class="absolute bottom-0 left-0 w-0 h-[1px] bg-primary transition-all duration-500 group-focus-within/input:w-full"></div>
+</div>
+</div>
+<!-- Action Button -->
+<div class="pt-4">
+<button class="w-full group/btn relative bg-primary text-on-primary font-label text-sm font-bold tracking-[0.2em] py-4 overflow-hidden transition-transform active:scale-95" type="submit">
+<!-- Button Texture Background -->
+<div class="absolute inset-0 opacity-20 mix-blend-overlay pointer-events-none bg-center" data-alt="macro texture of weathered gold leaf and hammered brass surface with fine scratches" style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuCYdMaLb9UtLUbDQ4XzYRM-Ugz-kd5d_qT3WbhQptdoHkPvh5b6yRtP5g_ph52rOi-kgfLo58NS0d5muBAA8f7xx7rkR960fKcHj2DDrQUAeH_GjapObKwdvZhrzffjoBuHfsgzQGKmQ-U5K2DRGtCyO6wpyxM_IisedLs12D4lzbyyW-hLgSoNAbWfYTju-UcCcij90pVot-U095reRubllCKmQF_J1xxf3IE0Lx18dzXxAtN2FkPLEsVVINtRVooZV2wZvBGLYyMx'); background-size: cover;">
+</div>
+<span class="relative z-10">INITIATE SYNCHRONIZATION</span>
+<div class="absolute inset-0 bg-white/20 translate-y-full group-hover/btn:translate-y-0 transition-transform duration-300"></div>
+</button>
+</div>
+<!-- Secondary Links -->
+<footer class="flex justify-between items-center pt-4">
+<button class="font-label text-[9px] uppercase tracking-tighter text-secondary hover:text-primary transition-colors" type="button">
+                            Forgot Identity?
+                        </button>
+<div class="h-4 w-[1px] bg-outline-variant/30"></div>
+<button class="font-label text-[9px] uppercase tracking-tighter text-secondary hover:text-primary transition-colors" type="button">
+                            Request Access
+                        </button>
+</footer>
+</form>
+</section>
+</div>
+<!-- Footer Data Stream -->
+<footer class="mt-16 w-full max-w-4xl flex flex-col md:flex-row justify-between items-center gap-6 opacity-40">
+<div class="flex items-center gap-4">
+<span class="material-symbols-outlined text-sm">settings_input_component</span>
+<p class="font-label text-[10px] tracking-widest uppercase">Nodes: 12 Active / 4 Latent</p>
+</div>
+<div class="flex items-center gap-4">
+<p class="font-label text-[10px] tracking-widest uppercase text-right">Sequence: 09.04.1892.ALPHA</p>
+<span class="material-symbols-outlined text-sm">database</span>
+</div>
+</footer>
+</main>
+<!-- Decorative Screen Elements (Animus Feel) -->
+<div class="fixed top-8 left-8 z-20 hidden md:block">
+<div class="font-label text-[9px] text-tertiary/60 space-y-1">
+<p>LAT: 48.8566° N</p>
+<p>LON: 2.3522° E</p>
+<p>ALT: 35M</p>
+</div>
+</div>
+<div class="fixed bottom-8 right-8 z-20 hidden md:block">
+<div class="flex items-center gap-2 text-primary/40">
+<span class="material-symbols-outlined text-xs">radar</span>
+<span class="font-label text-[9px] uppercase tracking-widest">Scanning World State...</span>
+</div>
+</div>
+</body></html>

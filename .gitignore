@@ -1,0 +1,29 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+dist/
+build/
+*.egg
+.env
+*.env*
+venv/
+.venv/
+
+# Django
+db.sqlite3
+*.log
+local_settings.py
+
+# Node / Expo
+frontend/node_modules/
+frontend/.expo/
+frontend/dist/
+frontend/*.local
+
+# OS
+.DS_Store
+Thumbs.db

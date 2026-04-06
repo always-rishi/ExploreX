@@ -1,0 +1,233 @@
+<!DOCTYPE html>
+
+<html class="dark" lang="en"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,200..800;1,6..72,200..800&amp;family=Work+Sans:wght@300;400;500;600;700&amp;family=Space+Grotesk:wght@300;400;500;600;700&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#0e0e0e",
+              "on-primary": "#3c2f00",
+              "inverse-surface": "#e5e2e1",
+              "surface-container-high": "#2a2a2a",
+              "surface-container": "#20201f",
+              "surface-container-highest": "#353535",
+              "on-error": "#690005",
+              "surface-bright": "#393939",
+              "secondary-fixed-dim": "#bacbbc",
+              "on-tertiary": "#581e00",
+              "on-tertiary-container": "#ffc1a7",
+              "on-tertiary-fixed": "#360f00",
+              "tertiary-fixed-dim": "#ffb596",
+              "surface-dim": "#131313",
+              "on-primary-fixed": "#241a00",
+              "on-secondary-fixed-variant": "#3b4a3f",
+              "primary-fixed": "#ffe088",
+              "secondary-fixed": "#d6e7d7",
+              "surface-variant": "#353535",
+              "on-primary-fixed-variant": "#574500",
+              "primary-fixed-dim": "#e9c349",
+              "surface-container-low": "#1c1b1b",
+              "primary": "#e9c349",
+              "on-secondary-container": "#afc0b1",
+              "tertiary-fixed": "#ffdbcd",
+              "on-background": "#e5e2e1",
+              "on-error-container": "#ffdad6",
+              "on-tertiary-fixed-variant": "#76320f",
+              "background": "#131313",
+              "surface": "#131313",
+              "on-secondary-fixed": "#101f15",
+              "inverse-primary": "#735c00",
+              "on-primary-container": "#f2cb51",
+              "secondary-container": "#404f43",
+              "secondary": "#bacbbc",
+              "inverse-on-surface": "#313030",
+              "outline-variant": "#54433a",
+              "error-container": "#93000a",
+              "on-surface": "#e5e2e1",
+              "tertiary-container": "#8d431f",
+              "on-secondary": "#253429",
+              "primary-container": "#6c5600",
+              "on-surface-variant": "#dac2b6",
+              "tertiary": "#ffb596",
+              "outline": "#a28c81",
+              "surface-tint": "#e9c349",
+              "error": "#ffb4ab"
+            },
+            fontFamily: {
+              "headline": ["Newsreader"],
+              "body": ["Work Sans"],
+              "label": ["Space Grotesk"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .noise-overlay {
+        background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='noiseFilter'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.65' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23noiseFilter)'/%3E%3C/svg%3E");
+        opacity: 0.04;
+        pointer-events: none;
+      }
+      .ink-bleed {
+        filter: blur(0.4px);
+      }
+      .brass-sheen {
+        background: linear-gradient(135deg, #e9c349 0%, #6c5600 100%);
+      }
+    </style>
+<style>
+    body {
+      min-height: max(884px, 100dvh);
+    }
+  </style>
+  </head>
+<body class="bg-background text-on-background font-body selection:bg-primary-container selection:text-on-primary-container min-h-screen">
+<div class="noise-overlay fixed inset-0 z-[100]"></div>
+<!-- TopAppBar -->
+<header class="fixed top-0 left-0 w-full z-50 flex justify-between items-center px-6 h-16 bg-stone-900 dark:bg-[#131313] border-b-2 border-[#353535] shadow-[0_4px_0_0_rgba(0,0,0,0.3)]">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-[#e9c349]" data-icon="explore">explore</span>
+<h1 class="text-2xl font-black uppercase tracking-widest text-[#e9c349] drop-shadow-sm font-serif">EXPLOREX</h1>
+</div>
+<div class="flex items-center gap-4">
+<button class="hover:bg-[#1c1b1b] transition-colors duration-300 p-2 rounded-sm Active: translate-y-0.5 transition-transform duration-100">
+<span class="material-symbols-outlined text-[#bacbbc]" data-icon="settings">settings</span>
+</button>
+</div>
+</header>
+<main class="pt-24 pb-32 px-6 max-w-6xl mx-auto grid grid-cols-1 lg:grid-cols-12 gap-12">
+<!-- Left Column: Identity & Rank -->
+<aside class="lg:col-span-4 space-y-8">
+<div class="relative group">
+<div class="aspect-[4/5] bg-surface-container-low overflow-hidden rounded-sm ring-1 ring-outline-variant/20 shadow-xl">
+<img alt="Explorer Portrait" class="w-full h-full object-cover grayscale contrast-125 mix-blend-luminosity opacity-80 group-hover:opacity-100 transition-opacity duration-700" data-alt="Grayscale studio portrait of a weathered explorer with a beard, wearing a canvas jacket, dramatic cinematic side lighting, grainy texture." src="https://lh3.googleusercontent.com/aida-public/AB6AXuDezYVXYOEMWibN4rSXYzvGGX6RjlOPzOHkEO-G61pRFAljcWwzq8EZV3b4GgBzSP6eNvNjVigIDd5BYG0dZAw9w7qvZ0waEEYdmCJFbR3J5600SsAVUX0bc9X7ixaO2nhgADoeZGSQG16UVLbrAW_royaqJSOfziUBZVbo10g119P3rgo07Z27FL9zASSjSUSXzXI5c52eE-V835odJrr2sbmo_50WkTp776APQVC_358Dl8ZsWohQGHRY29xNiKeuAi-zU-S7FGFb"/>
+<div class="absolute inset-0 bg-gradient-to-t from-background via-transparent to-transparent"></div>
+</div>
+<div class="absolute -bottom-4 -right-4 bg-primary p-4 shadow-lg rotate-3 border border-on-primary/10">
+<span class="font-label text-[10px] uppercase tracking-widest text-on-primary block mb-1">Current Designation</span>
+<h2 class="font-headline text-3xl font-bold text-on-primary leading-none italic">Pathfinder</h2>
+</div>
+</div>
+<section class="space-y-6 pt-8">
+<div>
+<div class="flex justify-between items-end mb-2">
+<label class="font-label text-[11px] uppercase tracking-[0.2em] text-tertiary italic">Progression towards 'Trailblazer'</label>
+<span class="font-label text-xs text-primary">XP 8,420 / 12,000</span>
+</div>
+<div class="h-4 bg-surface-container-highest rounded-sm p-[2px] shadow-inner overflow-hidden">
+<div class="h-full brass-sheen w-[70%] rounded-sm relative overflow-hidden">
+<div class="absolute inset-0 bg-white/10 opacity-30 skew-x-12 translate-x-10"></div>
+</div>
+</div>
+</div>
+<div class="grid grid-cols-2 gap-4">
+<div class="bg-surface-container-low p-4 border-l-2 border-secondary/30">
+<p class="font-label text-[10px] uppercase text-secondary/60 mb-1">Miles Traversed</p>
+<p class="font-headline text-2xl font-bold text-on-background">1,402</p>
+</div>
+<div class="bg-surface-container-low p-4 border-l-2 border-tertiary/30">
+<p class="font-label text-[10px] uppercase text-tertiary/60 mb-1">Discoveries</p>
+<p class="font-headline text-2xl font-bold text-on-background">42</p>
+</div>
+</div>
+</section>
+</aside>
+<!-- Right Column: The Journal Parchment -->
+<div class="lg:col-span-8">
+<div class="bg-surface-container text-on-surface-variant p-8 md:p-12 shadow-2xl relative min-h-[800px] border border-outline-variant/10">
+<!-- Journal Header -->
+<div class="mb-16 border-b border-outline-variant/20 pb-8 flex justify-between items-start">
+<div class="transform -rotate-1">
+<span class="font-label text-xs text-tertiary mb-2 block uppercase tracking-tighter italic">Personal Logbook // Series VII</span>
+<h3 class="font-headline text-5xl font-extrabold text-on-background tracking-tight">Elias Thorne</h3>
+<p class="font-body text-sm mt-4 max-w-xs leading-relaxed opacity-80">
+                            "The map is not the territory, but it is the only way back home once you've seen too much."
+                        </p>
+</div>
+<div class="text-right">
+<span class="material-symbols-outlined text-6xl text-outline-variant/20" data-icon="menu_book">menu_book</span>
+</div>
+</div>
+<!-- Timeline Entries -->
+<div class="space-y-16 relative">
+<!-- Vertical Timeline Guide -->
+<div class="absolute left-0 top-0 bottom-0 w-[1px] bg-gradient-to-b from-outline-variant/40 via-outline-variant/10 to-transparent ml-2"></div>
+<!-- Entry 1 -->
+<article class="relative pl-12 group">
+<div class="absolute left-0 top-2 w-4 h-4 rounded-full bg-primary border-4 border-surface-container shadow-[0_0_10px_rgba(233,195,73,0.3)]"></div>
+<header class="mb-4">
+<time class="font-label text-[11px] uppercase tracking-widest text-primary italic">October 14, 2023 // 45.2° N, 122.6° W</time>
+<h4 class="font-headline text-2xl font-bold text-on-background mt-1 group-hover:text-primary transition-colors">The Obsidian Peak Ascent</h4>
+</header>
+<div class="font-body text-base leading-relaxed text-on-surface/80 space-y-4">
+<p>Reached the summit before first light. The air was thin, smelling of sulfur and ancient stone. Found the markers left by the 1892 expedition—completely untouched by the passage of time. My brass compass struggled with the magnetic interference from the ore below.</p>
+</div>
+<div class="mt-6 flex gap-4">
+<div class="w-24 h-24 bg-surface-container-low rounded-sm overflow-hidden border border-outline-variant/20 rotate-2">
+<img alt="Mountain Peak" class="w-full h-full object-cover grayscale sepia-[.3]" data-alt="Close-up of jagged black volcanic mountain peak against a hazy morning sky, high contrast, documentary style photography." src="https://lh3.googleusercontent.com/aida-public/AB6AXuB2Bko3tQJYVUJH-R0Rs6a2-2SXEjYaai8HdvWGanptXt_JihSoQ75E6TUuAWEpzIr9GV-5EkTLMyZg1hVdS3KbAI-VcXzHbMicLVOsregQRRAZkgKa1lNjezg85L_YGb_H9ZhxD0sJ5LABMGq1W0V3P2pg1bTuXsaT1qzpoWNwuYCPL4lkY9ah0FaKCl1lTkLHOvTerqpU8VN9-ZHQmuomi5s10BZLtywCUPimG6Y28sD_wH0eZZKJEDZge4nNDq2lhShc73ckqKxH"/>
+</div>
+</div>
+</article>
+<!-- Entry 2 -->
+<article class="relative pl-12 group">
+<div class="absolute left-0 top-2 w-4 h-4 rounded-full bg-secondary border-4 border-surface-container"></div>
+<header class="mb-4">
+<time class="font-label text-[11px] uppercase tracking-widest text-secondary italic">September 02, 2023 // Forbidden Basin</time>
+<h4 class="font-headline text-2xl font-bold text-on-background mt-1">Whispers in the Pine</h4>
+</header>
+<div class="font-body text-base leading-relaxed text-on-surface/80">
+<p>Established base camp near the river fork. The local flora is bioluminescent at night—a soft, pulsing lichen green that mirrors the stars. Collected three samples of the 'Lichen Green' variant. Achievement unlocked: <span class="text-secondary italic">Environmental Archivist</span>.</p>
+</div>
+</article>
+<!-- Entry 3 -->
+<article class="relative pl-12 group opacity-60">
+<div class="absolute left-0 top-2 w-4 h-4 rounded-full bg-outline-variant border-4 border-surface-container"></div>
+<header class="mb-4">
+<time class="font-label text-[11px] uppercase tracking-widest text-on-surface-variant italic">August 15, 2023 // Delta Marshlands</time>
+<h4 class="font-headline text-2xl font-bold text-on-background mt-1">Log Entry: Failed Crossing</h4>
+</header>
+<div class="font-body text-base italic leading-relaxed text-on-surface/70">
+<p>Mud too deep. Equipment weight becoming a liability. Had to cache the heavy sensor arrays at waypoint 04. Will return with a pack animal in the spring.</p>
+</div>
+</article>
+</div>
+<!-- Decorative Page Number -->
+<div class="absolute bottom-8 right-12 flex items-center gap-4">
+<span class="font-label text-[10px] uppercase text-outline-variant tracking-widest">Page 144</span>
+<div class="w-8 h-[1px] bg-outline-variant/30"></div>
+</div>
+</div>
+</div>
+</main>
+<!-- BottomNavBar -->
+<nav class="fixed bottom-0 left-0 w-full z-50 flex justify-around items-center px-4 pb-4 pt-2 bg-[#1c1b1b] dark:bg-[#1c1b1b] rounded-t-sm border-t border-[#353535] shadow-[0_-4px_12px_rgba(0,0,0,0.5)] md:hidden">
+<button class="flex flex-col items-center justify-center text-[#bacbbc] p-3 opacity-60 hover:opacity-100 transition-all">
+<span class="material-symbols-outlined" data-icon="explore">explore</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#bacbbc] p-3 opacity-60 hover:opacity-100 transition-all">
+<span class="material-symbols-outlined" data-icon="assignment">assignment</span>
+</button>
+<button class="flex flex-col items-center justify-center text-[#bacbbc] p-3 opacity-60 hover:opacity-100 transition-all">
+<span class="material-symbols-outlined" data-icon="map">map</span>
+</button>
+<button class="flex flex-col items-center justify-center bg-[#353535] text-[#e9c349] rounded-sm p-3 ring-1 ring-[#e9c349]/20 scale-95 duration-150 ease-in-out">
+<span class="material-symbols-outlined" data-icon="menu_book">menu_book</span>
+</button>
+</nav>
+<!-- Desktop Navigation Side Anchors (Simulated) -->
+<div class="hidden md:flex fixed left-6 top-1/2 -translate-y-1/2 flex-col gap-8 z-40">
+<div class="w-1 h-24 bg-outline-variant/20 rounded-full relative">
+<div class="absolute top-0 left-0 w-full h-1/3 bg-primary rounded-full"></div>
+</div>
+<span class="font-label text-[10px] -rotate-90 uppercase tracking-[0.3em] text-outline-variant">Chronicle</span>
+</div>
+</body></html>
